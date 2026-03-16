@@ -1,0 +1,31 @@
+title: 'Page Builder'
+fields:
+  -
+    handle: builder_content
+    field:
+      type: replicator
+      display: 'Builder content'
+      sets:
+        new_set_group:
+          display: 'New Set Group'
+          sets:
+            content:
+              display: Content
+              fields: {  }
+            banner:
+              display: Banner
+              fields: {  }
+            navbar:
+              display: Navbar
+              fields:
+                -
+                  handle: logo
+                  field:
+                    container: assets
+                    type: assets
+                    display: Logo
+                -
+                  handle: navbar_content
+                  field:
+                    type: markdown
+                    display: Navbar_content
