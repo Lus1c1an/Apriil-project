@@ -6,8 +6,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{{ title ?? Jobb Med Vann }}</title>
         {{ vite src="resources/js/site.js|resources/css/site.css" }}
+        <script
+            src="https://kit.fontawesome.com/29731de5ca.js"
+            crossorigin="anonymous"
+        ></script>
     </head>
-    <body class="m-0 p-0 bg-white font-sans leading-normal text-black">
+    <body class="m-0 p-0 bg-background font-sans leading-normal text-black">
         <div class="mx-auto px-0 lg:min-h-screen flex flex-col items-center">
             {{ partial:partials/navbar }} {{ template_content }} {{
             partial:partials/footer }}
