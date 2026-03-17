@@ -1,0 +1,12 @@
+tree:
+  -
+    id: 87f1efc4-ac59-4631-9396-595a8b8590b0
+    title: Logo
+    data:
+      builder_content:
+        -
+          id: NmntZN24IIUXEZAN8KIcb
+          logo:
+            - logo/jobb-med-vann-logo.png
+          type: navbar
+          enabled: true

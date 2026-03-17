@@ -6,6 +6,11 @@ tabs:
       -
         fields:
           -
+            handle: navs_field
+            field:
+              type: navs
+              display: 'Navs Field'
+          -
             handle: title
             field:
               type: text
