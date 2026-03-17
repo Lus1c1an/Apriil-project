@@ -1,0 +1,9 @@
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: builder_content
+            field: page_builder.builder_content
